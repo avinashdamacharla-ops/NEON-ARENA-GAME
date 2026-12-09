@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neon Arena — Arcade Shooter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div>
+        <p class="eyebrow">ARCADE PROJECT</p>
+        <h1>NEON <span>ARENA</span></h1>
+        <p class="sub">Dodge the drones. Survive the arena. Beat your high score.</p>
+      </div>
+      <div class="stats">
+        <div><small>SCORE</small><strong id="score">0</strong></div>
+        <div><small>BEST</small><strong id="best">0</strong></div>
+        <div><small>SHIELDS</small><strong id="lives">3</strong></div>
+      </div>
+    </header>
+    <section class="game-wrap">
+      <canvas id="game" width="960" height="600" aria-label="Neon Arena game"></canvas>
+      <div class="overlay" id="overlay">
+        <div class="panel">
+          <p class="eyebrow">READY PLAYER?</p>
+          <h2 id="overlay-title">ENTER THE ARENA</h2>
+          <p id="overlay-copy">Move with WASD or arrow keys. Aim with your mouse and click to fire energy bolts.</p>
+          <button id="start">START GAME</button>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <span><kbd>W A S D</kbd> / <kbd>↑ ↓ ← →</kbd> Move</span>
+      <span><kbd>Mouse</kbd> Aim</span><span><kbd>Click</kbd> Fire</span>
+      <span><kbd>Space</kbd> Dash</span><span class="tip">Collect cyan orbs for bonus points.</span>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
